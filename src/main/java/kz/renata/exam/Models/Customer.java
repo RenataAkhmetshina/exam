@@ -23,9 +23,9 @@ public class Customer {
 
     @ManyToMany(fetch = FetchType.EAGER)
     @JoinTable(
-            name = "customerCart",
-            joinColumns = @JoinColumn(name = "customerId"),
-            inverseJoinColumns = @JoinColumn(name = "itemId")
+            name = "customer_cart",
+            joinColumns = @JoinColumn(name = "customer_id"),
+            inverseJoinColumns = @JoinColumn(name = "item_id")
     )
     private List<Item> cart;
 }
